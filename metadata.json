@@ -1,0 +1,5 @@
+{
+  "name": "Simulado Detran SP",
+  "description": "Aplicativo de simulado para a prova teórica do Detran SP, com questões reais, cálculo de tempo e gabarito detalhado.",
+  "requestFramePermissions": []
+}

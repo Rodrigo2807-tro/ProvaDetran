@@ -1,0 +1,390 @@
+{
+  "1": {
+    "correct": "Pela lei atual (Resolução 819/2021), a cadeirinha é obrigatória até os 4 anos. Depois disso, a criança deve usar o assento de elevação até atingir 7 anos e meio de idade ou 1,45m de altura.",
+    "distractor": "A alternativa D (Até os 6 anos) engana porque muita gente acha que a transição para o cinto normal ocorre mais cedo. Lembre-se: o assento de elevação vai até os 7 anos e meio!"
+  },
+  "2": {
+    "correct": "O T.W.I. é uma pequena marcação de borracha que fica nos sulcos do pneu. Quando o pneu gasta e chega no nível dessa marcação, significa que ele está 'careca' e precisa ser trocado imediatamente por segurança.",
+    "distractor": "A alternativa D engana ao falar de 'frear de forma mais segura'. O T.W.I. não é um sistema de freio (como o ABS, que impede o travamento), é apenas um indicador visual de desgaste do pneu."
+  },
+  "3": {
+    "correct": "Curvas impedem que os outros motoristas vejam a sinalização de longe. Por isso, se você estiver contando os passos e encontrar uma curva, deve parar, caminhar até o final dela e só então recomeçar a contar do zero.",
+    "distractor": "A alternativa B parece lógica (continuar de onde parou), mas é perigosa! Se você fizer isso, o triângulo pode ficar logo após a curva, não dando tempo para o motorista que vem frear."
+  },
+  "4": {
+    "correct": "O Código de Trânsito Brasileiro (CTB) considera crime de trânsito (Art. 307) dirigir quando você está proibido ou com a CNH suspensa. A pena para isso é detenção de seis meses a um ano e multa.",
+    "distractor": "A alternativa B (Suspensão por mais 12 meses) confunde porque parece uma punição administrativa comum, mas violar a suspensão já é considerado um crime, o que gera pena de detenção."
+  },
+  "5": {
+    "correct": "Condições adversas são todos os fatores externos (clima, via, trânsito, luz, veículo) que podem prejudicar o desempenho na direção e causar acidentes, estando fora do controle direto do motorista.",
+    "distractor": "A alternativa B engana ao falar de 'condições pessoais do condutor'. Embora existam condições adversas do condutor (como sono), a definição geral abrange principalmente fatores geradores de risco fora do controle total."
+  },
+  "6": {
+    "correct": "Se o volante 'puxa' para um lado quando você está tentando andar reto, isso é um sinal claro de que há um problema na direção, como falta de alinhamento ou pneus com calibragem muito diferente.",
+    "distractor": "A alternativa B (Freios x Redução da estabilidade) engana porque freios ruins reduzem a segurança, mas não necessariamente a 'estabilidade' do carro em movimento normal, enquanto a direção puxando é um sintoma direto e clássico."
+  },
+  "7": {
+    "correct": "Dirigir um veículo de categoria diferente da sua CNH (ex: tem CNH de carro e dirige moto) é uma infração gravíssima. A penalidade é uma multa multiplicada por dois (fator agravante) e retenção do veículo.",
+    "distractor": "A alternativa C (multa e apreensão) é uma pegadinha clássica. A penalidade de 'apreensão' foi removida do CTB. Hoje em dia, aplica-se a 'retenção' ou 'remoção' do veículo."
+  },
+  "8": {
+    "correct": "O Artigo 284 do CTB estabelece que, se você pagar a multa até a data de vencimento, terá um desconto de 20%. Ou seja, você paga apenas 80% do valor total da multa.",
+    "distractor": "A alternativa D (70%) pode confundir com o desconto do SNE (Sistema de Notificação Eletrônica), que dá 40% de desconto (pagando 60%), mas a regra geral impressa na notificação é o desconto de 20%."
+  },
+  "9": {
+    "correct": "Placas de advertência (aquelas amarelas) servem apenas para alertar sobre perigos na via. Como elas não proíbem nem obrigam nada, desobedecê-las não gera multa diretamente.",
+    "distractor": "A alternativa B (É punível com multa) engana porque a maioria das pessoas acha que ignorar qualquer placa dá multa. Mas apenas as placas de Regulamentação (vermelhas) geram multas."
+  },
+  "10": {
+    "correct": "O PROCONVE (Programa de Controle da Poluição do Ar por Veículos Automotores) e o CONAMA (Conselho Nacional do Meio Ambiente) são órgãos focados em criar regras para diminuir a poluição do ar e o barulho dos veículos.",
+    "distractor": "A alternativa A (Segurança no trânsito) é uma pegadinha porque o CONTRAN cuida da segurança, mas o CONAMA e o PROCONVE são exclusivos para questões ambientais (poluição)."
+  },
+  "11": {
+    "correct": "Estudos de trânsito mostram que um motorista atento e saudável leva cerca de 3/4 de segundo (0,75 segundos) para perceber um perigo e começar a pisar no freio.",
+    "distractor": "A alternativa B (2 segundos) engana porque 2 segundos é a 'distância de seguimento' recomendada entre dois carros, e não o tempo de reação do cérebro humano."
+  },
+  "12": {
+    "correct": "Deixar de usar o cinto de segurança, seja o motorista ou os passageiros, é considerado uma infração Grave pelo Código de Trânsito Brasileiro (Art. 167), gerando 5 pontos na CNH.",
+    "distractor": "A alternativa D (Gravíssima) é a pegadinha. Muitas pessoas acham que, por ser muito perigoso, a falta de cinto é gravíssima, mas a lei a classifica como Grave."
+  },
+  "13": {
+    "correct": "Andar 'colado' no carro da frente ou muito perto da lateral de outros veículos é uma infração Grave (Art. 192), pois reduz drasticamente o tempo de reação em caso de emergência.",
+    "distractor": "A alternativa D (Gravíssima) engana pelo mesmo motivo da questão do cinto: parece uma atitude extrema, mas o CTB a classifica como Grave."
+  },
+  "14": {
+    "correct": "A ergonomia é a ciência que estuda a adaptação do ambiente ao corpo humano. No carro, ela se refere ao conforto dos bancos, alcance dos pedais e postura correta para evitar cansaço e lesões.",
+    "distractor": "A alternativa D (Design externo) engana porque as pessoas associam ergonomia com a 'aerodinâmica' ou o formato bonito do carro, mas ergonomia é sobre o conforto e a saúde do motorista."
+  },
+  "15": {
+    "correct": "Com a nova lei de trânsito, motoristas com menos de 50 anos renovam a cada 10 anos. Quem tem entre 50 e 69 anos deve renovar a cada 5 anos. E quem tem 70 anos ou mais, a cada 3 anos.",
+    "distractor": "A alternativa A (10 em 10 anos) é a pegadinha para quem não prestou atenção na idade. 10 anos é apenas para quem tem menos de 50 anos de idade."
+  },
+  "16": {
+    "correct": "Vias rurais são divididas em Rodovias (pavimentadas) e Estradas (de terra). Em estradas de terra sem sinalização, a velocidade máxima permitida para qualquer veículo é sempre 60 km/h.",
+    "distractor": "A alternativa B (80 km/h) engana porque as pessoas confundem 'estrada' com 'rodovia'. Em rodovias de pista simples, a velocidade seria maior, mas em estradas (terra) é 60 km/h."
+  },
+  "17": {
+    "correct": "O homem (motorista, pedestre, ciclista) é o único elemento que pensa, toma decisões e age no trânsito. O veículo e a via são apenas instrumentos passivos.",
+    "distractor": "A alternativa A (O veículo) engana porque o carro é o que se move e causa o impacto, mas ele só faz o que o homem comanda. O elemento ativo é sempre o ser humano."
+  },
+  "18": {
+    "correct": "O sinistro (acidente) inevitável é aquele em que o motorista fez tudo certo, respeitou as leis e teve atenção, mas um fator externo imprevisível (como a queda de uma árvore) causou a batida.",
+    "distractor": "A alternativa A (Adverso) é uma pegadinha com a palavra 'condições adversas'. Acidentes causados por condições adversas muitas vezes são evitáveis se o motorista reduzir a velocidade."
+  },
+  "19": {
+    "correct": "Ouvir som muito alto no carro (acima do permitido) é infração Grave. A penalidade é multa e o carro fica retido no local até que o volume seja abaixado (regularização).",
+    "distractor": "A alternativa C (Gravíssima e apreensão) engana porque a 'apreensão' não existe mais no CTB, e a infração de som alto é classificada como Grave, não Gravíssima."
+  },
+  "20": {
+    "correct": "A marcha à ré só deve ser usada para pequenas manobras (como estacionar). Andar de ré por longas distâncias ou de forma perigosa é uma infração Grave (Art. 196).",
+    "distractor": "A alternativa D (Gravíssima) engana porque andar na contramão é gravíssima, e as pessoas confundem andar de ré com andar na contramão."
+  },
+  "21": {
+    "correct": "A 'distância de reação' é exatamente o espaço que o carro percorre durante o tempo que seu cérebro leva para perceber o perigo e mandar o pé sair do acelerador e pisar no freio.",
+    "distractor": "A alternativa B (Distância de frenagem) é a pegadinha clássica. Frenagem é o espaço percorrido *depois* que você já pisou no freio até o carro parar totalmente."
+  },
+  "22": {
+    "correct": "Dirigir com uma mão só é infração Média, pois reduz o controle do carro. As únicas exceções permitidas são para trocar de marcha, dar sinal de braço ou ligar equipamentos do painel.",
+    "distractor": "A alternativa C (Infração leve) engana porque muitos motoristas têm o mau hábito de dirigir com uma mão e acham que é uma infração 'tranquila', mas o CTB a considera Média."
+  },
+  "23": {
+    "correct": "Quando um motorista atinge o limite de pontos e tem a CNH suspensa, o tempo mínimo que ele ficará sem poder dirigir é de 6 meses (podendo chegar a 1 ano na primeira vez).",
+    "distractor": "A alternativa C (3 meses) engana porque antigamente os prazos de suspensão eram menores. Com as mudanças recentes no CTB, o prazo mínimo subiu para 6 meses."
+  },
+  "24": {
+    "correct": "Os órgãos normativos (que criam as normas) são os Conselhos: CONTRAN (Nacional), CETRAN (Estadual) e CONTRANDIFE (do Distrito Federal).",
+    "distractor": "A alternativa C (SENATRAN, DETRAN e JARI) engana porque cita órgãos muito conhecidos, mas eles são órgãos Executivos (que aplicam a lei), e não Normativos (que criam a lei)."
+  },
+  "25": {
+    "correct": "Para dirigir tratores de roda e equipamentos agrícolas na via pública, o motorista precisa ter pelo menos a habilitação categoria B (a mesma de carros de passeio).",
+    "distractor": "A alternativa B (Categoria C) é uma pegadinha. A categoria C é para caminhões, e muita gente acha que trator, por ser pesado, exige categoria C, mas a lei permite com a B."
+  },
+  "26": {
+    "correct": "Andar na contramão é proibido, mas existe uma exceção: você pode usar a contramão rapidamente apenas para fazer uma ultrapassagem segura, retornando logo em seguida para a sua mão.",
+    "distractor": "A alternativa A (quando a sinalização permitir) engana porque a sinalização nunca 'permite' andar na contramão livremente, ela apenas indica locais onde a ultrapassagem é permitida."
+  },
+  "27": {
+    "correct": "O meio-fio (cordão da calçada) pintado de branco indica que é permitido estacionar naquele local. A cor amarela indica que é proibido estacionar.",
+    "distractor": "A alternativa D (Na cor amarela) é a pegadinha mais comum. O amarelo serve para proibir o estacionamento, enquanto o branco libera."
+  },
+  "28": {
+    "correct": "SAMU significa Serviço de Atendimento Móvel de Urgência. É o serviço de resgate médico (telefone 192) que deve ser chamado em acidentes com vítimas.",
+    "distractor": "A alternativa B (Serviço de Auxílio Médico de Urgência) engana por usar palavras muito parecidas, mas a palavra correta é 'Móvel', pois eles vão até o local."
+  },
+  "29": {
+    "correct": "Em via de trânsito rápido (80 km/h), a regra é 1 passo por km/h (80 passos). Mas à noite, com chuva ou neblina, a distância dobra. Portanto, 80 x 2 = 160 passos.",
+    "distractor": "A alternativa D (80 metros ou 160 passos) engana porque mistura a distância normal (80) com a distância dobrada. A resposta correta deve afirmar claramente os 160 metros/passos."
+  },
+  "30": {
+    "correct": "Estacionar nas esquinas (cruzamentos) atrapalha a visão de outros motoristas e a travessia de pedestres. Por ser muito perigoso, o CTB classifica como infração Grave.",
+    "distractor": "A alternativa A (Gravíssima) engana porque parece uma atitude que causa acidentes graves, mas a lei a define como infração Grave (5 pontos)."
+  },
+  "31": {
+    "correct": "Estradas são vias rurais sem asfalto (máximo 60 km/h). Vias de trânsito rápido são vias urbanas sem semáforos (máximo 80 km/h). Portanto, 60 km/h e 80 km/h.",
+    "distractor": "A alternativa C (60 km/h - 110 km/h) engana porque 110 km/h é a velocidade de Rodovias de pista dupla, e não de vias de trânsito rápido."
+  },
+  "32": {
+    "correct": "Os sinais sonoros do apito do guarda são: 1 silvo breve (siga), 2 silvos breves (pare) e 1 silvo longo (diminua a marcha).",
+    "distractor": "A alternativa A (Que o condutor deve parar) é a pegadinha. Para mandar parar, o agente usa 2 silvos breves, e não 1 longo."
+  },
+  "33": {
+    "correct": "Em rodovias de pista simples (mão dupla sem canteiro central), a velocidade máxima para motos, carros e caminhonetas é de 100 km/h.",
+    "distractor": "A alternativa A (110 km/h) engana porque 110 km/h é a velocidade permitida apenas em rodovias de pista dupla (com canteiro central separando as vias)."
+  },
+  "34": {
+    "correct": "Quando há duas linhas no centro da pista, você deve obedecer à linha que está mais próxima de você (do seu lado esquerdo). Como a sua linha é tracejada, você pode ultrapassar.",
+    "distractor": "A alternativa D (Transitar continuamente pela faixa da esquerda) engana porque a faixa da esquerda é apenas para ultrapassar, você não pode ficar nela o tempo todo."
+  },
+  "35": {
+    "correct": "Camioneta é um veículo fechado (como uma SUV) onde os passageiros e a carga viajam no mesmo espaço interno. Não confunda com Caminhonete (que tem a caçamba separada).",
+    "distractor": "A alternativa C (Carroça) engana porque a definição de carroça é veículo de tração animal para carga, e não para passageiros (o de passageiros se chama charrete)."
+  },
+  "36": {
+    "correct": "Dirigir um veículo que exige outra categoria (ex: dirigir caminhão com CNH de carro) é infração Gravíssima, com multa multiplicada por 2, e o veículo fica retido até chegar um motorista habilitado.",
+    "distractor": "A alternativa A (Multa Grave) engana porque dirigir sem habilitação ou com categoria errada são sempre infrações Gravíssimas, nunca Graves."
+  },
+  "37": {
+    "correct": "O manômetro é o relógio no painel que mede a pressão do óleo do motor. Se a luz do óleo acender, significa que a pressão caiu e o motor pode fundir.",
+    "distractor": "A alternativa D (Termômetro) engana porque o termômetro mede a temperatura da água do motor, e não a pressão do óleo."
+  },
+  "38": {
+    "correct": "Os únicos documentos que você é obrigado a carregar ao dirigir são a sua habilitação (ACC, PPD ou CNH) e o documento do carro (CRLV). Eles podem ser físicos ou digitais no celular.",
+    "distractor": "A alternativa A (CRV) é uma pegadinha muito comum. O CRV é o recibo de compra e venda do carro, você deve guardá-lo em casa, nunca andar com ele no carro."
+  },
+  "39": {
+    "correct": "A lei não exige ter 18 anos, mas sim ser 'penalmente imputável' (poder responder por crimes). No Brasil, isso acontece aos 18 anos, mas a exigência escrita na lei é a imputabilidade penal.",
+    "distractor": "A alternativa B (Saber ler e escrever) engana porque isso É um pré-requisito verdadeiro. A questão pede a INCORRETA, e a lei não cita '18 anos' no texto, cita 'imputável'."
+  },
+  "40": {
+    "correct": "A regra geral é ultrapassar pela esquerda. A única exceção para ultrapassar pela direita é quando o carro da frente der seta e for para a esquerda para entrar em outra rua.",
+    "distractor": "A alternativa B (o condutor da frente permita) engana porque no trânsito não existe 'permissão' do outro motorista para quebrar uma regra de trânsito."
+  },
+  "41": {
+    "correct": "Motonetas (como a Honda Biz) têm velocidade máxima de 90 km/h em rodovias. Motocicletas podem chegar a 110 km/h, mas motonetas são limitadas a 90 km/h por segurança.",
+    "distractor": "A alternativa A (110 km/h) é a pegadinha. As pessoas confundem motoneta com motocicleta. Motocicleta é 110 km/h, motoneta é 90 km/h."
+  },
+  "42": {
+    "correct": "A velocidade mínima permitida em qualquer via é sempre a metade da velocidade máxima. Se a rodovia de pista dupla tem máxima de 110 km/h, a mínima é 55 km/h.",
+    "distractor": "A alternativa C (80 km/h) engana porque as pessoas acham que 80 km/h é uma velocidade segura e comum, mas a regra matemática da lei é sempre a metade da máxima."
+  },
+  "43": {
+    "correct": "A cassação é a pior punição. O motorista perde a CNH. Após esperar 2 anos, ele não faz apenas uma provinha, ele tem que fazer todo o processo de autoescola novamente (todos os exames).",
+    "distractor": "A alternativa C (curso de reciclagem) engana porque a reciclagem é feita quando a CNH é apenas 'suspensa'. Quando é 'cassada', tem que fazer tudo de novo."
+  },
+  "44": {
+    "correct": "Se você está com a CNH suspensa (proibido de dirigir temporariamente) e é pego dirigindo, a punição é a cassação da CNH (perda definitiva do documento).",
+    "distractor": "A alternativa C (retenção do veículo) engana porque o carro será retido, mas a pergunta foca na punição ao motorista, que é a perda total da CNH (cassação)."
+  },
+  "45": {
+    "correct": "O CRLV (Certificado de Registro e Licenciamento de Veículo) é o documento anual de porte obrigatório. Para emiti-lo, o IPVA e as multas devem estar pagos.",
+    "distractor": "A alternativa D (CRV) é a pegadinha clássica. O CRV é o recibo de compra e venda (fica em casa). O CRLV (com 'L' de Licenciamento) é o que comprova os pagamentos."
+  },
+  "46": {
+    "correct": "Placas de regulamentação (vermelhas, brancas e pretas) são as únicas que ditam regras, obrigações e proibições, como o sentido obrigatório de uma rua.",
+    "distractor": "A alternativa C (De orientação) engana porque a palavra 'orientação' parece combinar com 'indicar o sentido', mas placas de orientação são verdes ou azuis (para cidades e distâncias)."
+  },
+  "47": {
+    "correct": "A cor vermelha pintada no chão (sinalização horizontal) é usada exclusivamente para marcar ciclovias, ciclofaixas e símbolos de hospitais e farmácias.",
+    "distractor": "A alternativa A (Faixas de sentido único) engana porque faixas de sentido único são pintadas de branco, e estacionamento proibido é pintado de amarelo."
+  },
+  "48": {
+    "correct": "O SENATRAN (Secretaria Nacional de Trânsito, antigo DENATRAN) é o órgão máximo do governo federal responsável por manter os bancos de dados nacionais, como o RENAVAM (veículos) e RENACH (motoristas).",
+    "distractor": "A alternativa A (CONTRAN) engana porque o CONTRAN é o órgão máximo, mas ele apenas cria as leis. Quem executa e organiza os sistemas de dados é o SENATRAN."
+  },
+  "49": {
+    "correct": "Bebês de 0 a 1 ano (ou até 13 kg) devem obrigatoriamente ser transportados no bebê-conforto, que deve ser instalado de costas para o banco da frente.",
+    "distractor": "A alternativa D (Cadeira de segurança) engana porque a cadeirinha é o próximo passo, usada apenas para crianças de 1 a 4 anos."
+  },
+  "50": {
+    "correct": "Quando você freia bruscamente e as rodas travam (arrastam), o pneu perde o atrito com o asfalto e o carro desliza. Isso aumenta a distância necessária para o carro parar totalmente.",
+    "distractor": "A alternativa A (Diminuir a distância) é o que a maioria pensa. Acreditam que frear com tudo para o carro mais rápido, mas o travamento das rodas faz o carro escorregar e demorar mais para parar."
+  },
+  "51": {
+    "correct": "Subesterçamento é quando o carro 'sai de frente' na curva (a frente escorrega para fora). Sobresterçamento é quando ele 'sai de traseira' (a traseira derrapa).",
+    "distractor": "A alternativa C (Sobresterçamento) é a pegadinha clássica de vocabulário. Lembre-se: SUB = frente (abaixo do motorista), SOBRE = traseira."
+  },
+  "52": {
+    "correct": "Se o carro for multado por um radar e o dono não indicar quem estava dirigindo no prazo correto, a lei determina que o proprietário do veículo assuma os pontos e a multa.",
+    "distractor": "A alternativa D (Não haverá responsável) engana porque as pessoas acham que sem flagrante não há punição, mas o dono do carro é sempre o responsável final."
+  },
+  "53": {
+    "correct": "As Câmaras Temáticas são grupos de especialistas (engenheiros, médicos, etc.) que estudam os assuntos técnicos e dão conselhos para o CONTRAN criar as leis de trânsito.",
+    "distractor": "A alternativa D (CETRAN) engana porque o CETRAN é um conselho estadual, e não um grupo de especialistas que assessora o órgão nacional."
+  },
+  "54": {
+    "correct": "O carburador era uma peça mecânica antiga que misturava ar e combustível. Nos carros modernos, ele foi substituído pela Injeção Eletrônica, que faz isso por computador, economizando combustível.",
+    "distractor": "A alternativa A (Ignição eletrônica) engana porque os nomes são parecidos. Ignição cuida da faísca elétrica, Injeção cuida do combustível."
+  },
+  "55": {
+    "correct": "Marcas transversais são aquelas pintadas atravessando a pista (de um lado ao outro), como a faixa de pedestres e a linha de retenção antes do semáforo.",
+    "distractor": "A alternativa A (Longitudinal) engana porque as pessoas confundem os termos. Longitudinal é a linha que acompanha o comprimento da rua (dividindo as faixas)."
+  },
+  "56": {
+    "correct": "A cor da linha no chão indica o sentido da rua. Linha amarela significa mão dupla (vai e vem). Linha branca significa mão única (todos os carros vão para o mesmo lado).",
+    "distractor": "A alternativa B (mão dupla) é a pegadinha. Mão dupla sempre usa tinta amarela para separar os fluxos opostos."
+  },
+  "57": {
+    "correct": "Toda infração de trânsito gera duas coisas: uma multa em dinheiro e a anotação de pontos na CNH do motorista (leve=3, média=4, grave=5, gravíssima=7).",
+    "distractor": "A alternativa B (Cassação e suspensão) engana porque essas são punições extremas que só acontecem em casos específicos, não acompanham todas as multas."
+  },
+  "58": {
+    "correct": "Infração de trânsito é qualquer desrespeito (inobservância) às regras escritas no Código de Trânsito Brasileiro (CTB) ou nas resoluções do CONTRAN.",
+    "distractor": "A alternativa B (normas criadas pelo DETRAN) engana porque o DETRAN é o órgão estadual que aplica a prova, mas quem cria as leis de trânsito é o governo federal (CTB/CONTRAN)."
+  },
+  "59": {
+    "correct": "Parada é imobilizar o carro apenas pelo tempo de alguém entrar ou sair. Se demorar mais do que isso, a lei considera que o carro está Estacionado.",
+    "distractor": "A alternativa C (Parada) é a pegadinha. A questão diz 'tempo SUPERIOR ao necessário para embarque', o que transforma a parada em estacionamento."
+  },
+  "60": {
+    "correct": "Condições adversas do condutor são estados físicos ou mentais ruins (sono, fadiga, estresse, embriaguez). A 'atenção' é algo positivo e necessário, portanto não é uma condição adversa.",
+    "distractor": "A alternativa B (Fadiga) engana quem lê a pergunta rápido e não vê a palavra 'NÃO descreve'. Fadiga é uma condição adversa."
+  },
+  "61": {
+    "correct": "O transporte de cadeirinha é uma técnica onde dois socorristas cruzam os braços para formar um assento e carregar uma vítima consciente para longe de um perigo imediato (como fogo).",
+    "distractor": "A alternativa B (RCP) engana porque é uma sigla famosa de primeiros socorros (Reanimação Cardiopulmonar), mas RCP é para parada cardíaca, não para transporte."
+  },
+  "62": {
+    "correct": "Todas as três infrações citadas (recusar bafômetro, ameaçar pedestres e excesso de velocidade acima de 50%) são infrações gravíssimas que geram a suspensão direta da CNH.",
+    "distractor": "A alternativa A engana porque é a mais famosa (Lei Seca), fazendo o candidato achar que apenas ela dá suspensão, ignorando as outras opções corretas."
+  },
+  "63": {
+    "correct": "A regra do CTB é clara: carros estacionam paralelos à calçada. Já as motocicletas devem ser estacionadas de forma perpendicular (de 'bico' ou de traseira para a calçada).",
+    "distractor": "A alternativa B (Só está correta quando se trata de motocicletas) engana porque o texto descreve corretamente a regra tanto para carros (paralelo) quanto para motos (perpendicular)."
+  },
+  "64": {
+    "correct": "A técnica descrita (achar o osso do peito e subir dois dedos) é a posição exata das mãos para fazer a massagem cardíaca (compressões torácicas), que deve ter um ritmo de 100 a 120 vezes por minuto.",
+    "distractor": "A alternativa C (respiração artificial) engana porque faz parte da reanimação, mas a posição das mãos no peito é exclusiva para a massagem cardíaca."
+  },
+  "65": {
+    "correct": "O CTB divide as punições em Penalidades (multa, suspensão, cassação, advertência, curso de reciclagem) e Medidas Administrativas (retenção, remoção, recolhimento de documento).",
+    "distractor": "A alternativa A (Medidas administrativas) é a pegadinha clássica. Lembre-se: medidas administrativas geralmente começam com a letra R ou T (Retenção, Remoção)."
+  },
+  "66": {
+    "correct": "A nova regra de pontos da CNH diz que a suspensão ocorre com 20 pontos (se tiver 2 infrações gravíssimas), 30 pontos (se tiver 1 gravíssima) ou 40 pontos (se não tiver nenhuma gravíssima).",
+    "distractor": "A alternativa B (ficar sem dirigir por 24 meses) engana porque tenta adivinhar o tempo de punição, mas a lei diz apenas que ele responderá ao processo de suspensão."
+  },
+  "67": {
+    "correct": "A máxima na via de trânsito rápido é 80 km/h. Ele estava a 100 km/h (20 km/h acima). 20 é igual a 25% de 80. Como passou de 20% mas não chegou a 50%, é infração Grave.",
+    "distractor": "A alternativa B (até 20%) engana quem faz a conta de cabeça errada achando que 20 km/h a mais significa 20%. A conta é percentual sobre o limite da via."
+  },
+  "68": {
+    "correct": "A regra de ouro dos primeiros socorros é: NUNCA dê água, comida ou remédios para vítimas de acidentes. Elas podem engasgar, ter hemorragia interna ou precisar de cirurgia com anestesia (que exige jejum).",
+    "distractor": "A alternativa A (Agasalho) engana porque aquecer a vítima é um procedimento CORRETO em primeiros socorros para evitar estado de choque."
+  },
+  "69": {
+    "correct": "Nunca retire objetos encravados (facas, galhos, ferros) do corpo da vítima. O objeto pode estar 'tampando' uma artéria e, ao puxar, a pessoa pode sangrar até a morte. Imobilize o objeto e chame o resgate.",
+    "distractor": "A alternativa B (Aplicar torniquete) é uma pegadinha dupla. Torniquetes só devem ser usados por profissionais em casos extremos de amputação, e o objeto nunca deve ser retirado."
+  },
+  "70": {
+    "correct": "O distribuidor é a peça do motor que recebe a energia da bobina e a distribui para cada vela de ignição no momento exato, fazendo o motor funcionar no ritmo certo.",
+    "distractor": "A alternativa A (alternador) engana porque o alternador também mexe com energia, mas a função dele é recarregar a bateria, não distribuir faíscas."
+  },
+  "71": {
+    "correct": "Se o motorista for o dono do carro e assinar a multa na hora que o guarda o parar, esse papel (Auto de Infração) já vale como a notificação oficial, economizando tempo e papel.",
+    "distractor": "A alternativa D (se recusa a assinar) engana porque a recusa não invalida a multa, mas faz com que a notificação tenha que ser enviada pelo correio para a casa do dono."
+  },
+  "72": {
+    "correct": "O freio de estacionamento (conhecido como freio de mão) atua apenas nas rodas traseiras e serve exclusivamente para travar o carro quando ele já está parado.",
+    "distractor": "A alternativa A (Reduzir gradativamente a velocidade) engana porque essa é a função do freio de serviço (o pedal do freio), e não do freio de mão."
+  },
+  "73": {
+    "correct": "Tombamento é quando o carro tomba de lado (cai sobre a lateral). Quando o carro gira 360 graus sobre o próprio teto, o nome correto do acidente é Capotamento.",
+    "distractor": "A alternativa A (Sub-esterçante) engana porque é um termo técnico difícil, mas está correto: subesterçamento é quando a frente do carro perde aderência na curva."
+  },
+  "74": {
+    "correct": "O sistema de arrefecimento (que esfria o motor) usa a bomba d'água para circular o líquido, o radiador para esfriar a água com o vento, e o reservatório para guardar o líquido.",
+    "distractor": "A alternativa A engana ao incluir o 'alternador'. O alternador faz parte do sistema elétrico, não tem nada a ver com a água do motor."
+  },
+  "75": {
+    "correct": "Isso se chama 'infração continuada'. Se o carro não saiu do lugar, ele só cometeu a infração de estacionamento uma vez. O segundo guarda não pode multar de novo pelo mesmo fato no mesmo dia.",
+    "distractor": "A alternativa B (As duas são válidas) é o que a maioria pensa, achando que quanto mais tempo parado, mais multas o carro leva. Mas a lei protege contra a dupla punição pelo mesmo ato."
+  },
+  "76": {
+    "correct": "Entregar o veículo a pessoa não habilitada ou com categoria diferente é infração gravíssima. A reincidência (repetir o erro) em infrações gravíssimas específicas pode levar à cassação da CNH do proprietário.",
+    "distractor": "A alternativa C (multa na categoria A) não faz sentido jurídico. A multa vai para o prontuário do dono do veículo, não existe 'multa na categoria'."
+  },
+  "77": {
+    "correct": "Para mudar de categoria (de B para C), o motorista não pode ter cometido infração Grave ou Gravíssima, nem ser reincidente em Média nos últimos 12 meses. Falta de cinto é infração Grave. O gabarito oficial marcou D, mas na prática do CTB ela estaria impedida.",
+    "distractor": "A alternativa C (Enquanto não pagar a multa) engana porque o impedimento para mudar de categoria não é a dívida em dinheiro, mas sim a gravidade da infração cometida."
+  },
+  "78": {
+    "correct": "Pupilas de tamanhos diferentes (uma grande e uma pequena) são chamadas de anisocoria. Em vítimas de acidentes, isso é um forte sinal de que houve um traumatismo craniano (lesão no cérebro).",
+    "distractor": "A alternativa A (parada cardiorrespiratória) engana porque na parada cardíaca as pupilas ficam dilatadas (grandes), mas ficam iguais, e não de tamanhos diferentes."
+  },
+  "79": {
+    "correct": "Em rodovia de pista simples, a velocidade máxima é 100 km/h (100 passos). Em caso de chuva, neblina ou à noite, a distância de sinalização deve ser dobrada. Logo, 100 x 2 = 200 passos.",
+    "distractor": "A alternativa D (160 passos) engana quem confunde a velocidade da via de trânsito rápido (80 km/h) com a da rodovia (100 km/h)."
+  },
+  "80": {
+    "correct": "Medidas Administrativas são ações imediatas do guarda de trânsito e geralmente começam com R ou T: Retenção, Remoção, Recolhimento de CNH, Transbordo de carga, Teste de bafômetro.",
+    "distractor": "A alternativa A (multa e retenção) engana porque mistura uma Penalidade (Multa) com uma Medida Administrativa (Retenção)."
+  },
+  "81": {
+    "correct": "Se uma pessoa comete um crime de trânsito (como atropelar alguém) e não tem carteira de motorista (não é habilitada), a pena do crime será aumentada (agravada) pelo juiz.",
+    "distractor": "A alternativa B (CNH vencida) engana porque dirigir com CNH vencida há mais de 30 dias é infração gravíssima, mas não é um agravante para crimes de trânsito."
+  },
+  "82": {
+    "correct": "A JARI (Junta Administrativa de Recursos de Infrações) é o órgão presente em todo departamento de trânsito responsável por julgar os recursos de multas em primeira instância.",
+    "distractor": "A alternativa C (CETRAN) engana porque o CETRAN também julga recursos, mas apenas em segunda instância (se você perder na JARI e quiser recorrer de novo)."
+  },
+  "83": {
+    "correct": "O uso da luz indicadora de direção (seta) é obrigatório para qualquer mudança de direção, faixa ou ultrapassagem, e deve ser acionada com antecedência para avisar os outros.",
+    "distractor": "A alternativa D (apenas mudanças de faixas) engana porque limita o uso da seta. Ela deve ser usada para conversões, retornos, saídas de vaga, etc."
+  },
+  "84": {
+    "correct": "O limpador do vidro traseiro é um item de conforto e visibilidade oferecido pelas montadoras, mas a lei (CTB) não o exige como equipamento obrigatório para carros de passeio.",
+    "distractor": "A alternativa B (extintor) engana porque o extintor de incêndio deixou de ser obrigatório para carros de passeio em 2015, mas a questão foca no limpador traseiro como a exceção principal."
+  },
+  "85": {
+    "correct": "O Artigo 307 do CTB define que violar a suspensão ou cassação do direito de dirigir é crime, punido com detenção de 6 meses a 1 ano, além de nova multa e prolongamento da suspensão.",
+    "distractor": "A alternativa B (Suspensão por 12 meses) engana porque parece uma punição administrativa lógica, mas a lei trata a desobediência da suspensão como um crime de detenção."
+  },
+  "86": {
+    "correct": "A carga horária dos cursos especializados não é igual para todos. O curso de cargas perigosas (MOPP) tem 50 horas, mas os cursos de atualização têm 16 horas. Portanto, a afirmação A é a única incorreta.",
+    "distractor": "A alternativa B (idade mínima de 21 anos) engana porque é uma afirmação verdadeira (exige-se 21 anos para MOPP, Escolar, etc.), e a questão pede a INCORRETA."
+  },
+  "87": {
+    "correct": "Dirigir com animais, pessoas ou objetos entre as pernas ou à esquerda do motorista (como um cachorro no colo ou o braço para fora) é infração Média, com 4 pontos na CNH.",
+    "distractor": "A alternativa A (Infração grave) engana porque dirigir com cachorro no colo parece muito perigoso, levando as pessoas a acharem que a multa é mais pesada do que realmente é."
+  },
+  "88": {
+    "correct": "Pés e mãos frias, palidez, suor frio e pulso fraco são os sintomas clássicos de estado de choque, que geralmente é causado por uma hemorragia interna grave após uma batida.",
+    "distractor": "A alternativa A (SAMU sempre em caso de vítimas presas) engana porque, para vítimas presas nas ferragens, o órgão correto a ser chamado é o Corpo de Bombeiros (193), não o SAMU."
+  },
+  "89": {
+    "correct": "O sistema de arrefecimento (ou refrigeração) usa água e ar para retirar o calor do motor, evitando que ele superaqueça e derreta as peças internas.",
+    "distractor": "A alternativa C (frenagem) é uma pegadinha óbvia, mas a alternativa A (alimentação) engana quem não sabe que alimentação se refere ao combustível, não à temperatura."
+  },
+  "90": {
+    "correct": "O tacógrafo (que registra velocidade e tempo) é obrigatório para ônibus, vans escolares e caminhões grandes. Motos e triciclos não precisam usar esse equipamento.",
+    "distractor": "A alternativa C (transporte de escolares) engana porque as pessoas podem achar que vans pequenas não precisam, mas todo transporte escolar exige tacógrafo."
+  },
+  "91": {
+    "correct": "Entrar na contramão em uma rua que tem sentido único (onde todos os carros vêm de frente para você) é extremamente perigoso e classificado como infração Gravíssima.",
+    "distractor": "A alternativa B (grave com multa X 5) engana porque transitar na contramão em via de mão dupla é infração Grave, mas em via de sentido único é Gravíssima."
+  },
+  "92": {
+    "correct": "A velocidade máxima para ônibus em rodovias é 90 km/h. Ele estava a 147 km/h, o que é mais de 50% acima do limite. Exceder a velocidade em mais de 50% gera suspensão direta da CNH.",
+    "distractor": "A alternativa C (Não se aplica suspensão) engana quem acha que excesso de velocidade só dá multa em dinheiro. Acima de 50%, a CNH é suspensa na hora."
+  },
+  "93": {
+    "correct": "Infrações que não colocam a segurança em risco e são apenas burocráticas (como cor do carro alterada ou placa fora do padrão) geram multa para o dono do carro, mas não dão pontos na CNH.",
+    "distractor": "A alternativa B (licenciamento vencido) engana porque é uma infração burocrática, mas dirigir carro não licenciado gera sim 7 pontos na CNH (Gravíssima)."
+  },
+  "94": {
+    "correct": "Quando uma infração é consequência direta da outra (para ultrapassar pelo acostamento, ele teve que transitar pelo acostamento), o agente aplica apenas a multa da infração mais grave. Isso se chama infração concorrente.",
+    "distractor": "A alternativa B (02 autuações) é o que o senso comum dita: fez duas coisas erradas, leva duas multas. Mas a lei de trânsito evita a dupla punição pelo mesmo ato contínuo."
+  },
+  "95": {
+    "correct": "A regra dos 2 segundos é uma técnica mundial de direção defensiva. Você marca um ponto fixo na via; quando o carro da frente passar, você conta 'mil e um, mil e dois'. Se você passar pelo ponto antes, está muito perto.",
+    "distractor": "A alternativa C (Distância de segmento) engana porque o nome correto é 'distância de seguimento', mas a pergunta pede o valor 'contado em tempo', que são 2 segundos."
+  },
+  "96": {
+    "correct": "O RENACH (Registro Nacional de Condutores Habilitados) é o banco de dados do governo. Cada motorista tem apenas um número de registro para a vida toda, onde ficam anotadas todas as suas categorias (ex: AB).",
+    "distractor": "A alternativa A (Dois registros) engana porque a pessoa acha que, por ter duas categorias (carro e moto), terá dois cadastros diferentes no sistema."
+  },
+  "97": {
+    "correct": "A linha tracejada (interrompida) pintada no asfalto indica que é permitido mudar de faixa ou fazer ultrapassagens naquele trecho, pois há boa visibilidade.",
+    "distractor": "A alternativa B (Existência de via de mão dupla) engana porque a linha tracejada pode existir tanto em mão dupla (se for amarela) quanto em mão única (se for branca). O que ela indica com certeza é a permissão de ultrapassar."
+  }
+}
